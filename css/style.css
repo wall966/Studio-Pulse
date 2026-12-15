@@ -127,6 +127,9 @@ a { color: inherit; }
 .topo .rede { height: 40px; padding: 0; border-radius: 50%; background: var(--roxo); transition: filter .2s; }
 .topo .rede:last-child { background: var(--amarelo); color: var(--preto); }
 .topo .rede:hover { filter: brightness(1.1); }
+/* Botão EN/PT */
+.idioma { width: 40px; height: 40px; border: 2px solid var(--amarelo); border-radius: 50%; background: none; color: var(--amarelo); font: 700 .875rem/1 'Archivo', system-ui, sans-serif; cursor: pointer; transition: background .2s, color .2s; }
+.idioma:hover { background: var(--amarelo); color: var(--preto); }
 
 /* Botão fixo, só no celular */
 .flutuante {
@@ -144,7 +147,7 @@ a { color: inherit; }
   .topo .container { min-height: 88px; }
   .topo img { width: 176px; }
   .topo a { font-size: 1.0625rem; }
-  .topo .rede { width: 48px; height: 48px; }
+  .topo .rede, .idioma { width: 48px; height: 48px; }
   html { scroll-padding-top: 88px; }
   .topo nav { gap: 32px; }
   .so-desktop { display: block; }

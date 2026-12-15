@@ -2,7 +2,7 @@
 
 Landing page for **Studio Pulse**, a personal training studio in Penápolis, São Paulo, Brazil, founded by trainer Maiara Cazarotti. The page introduces the studio and lets visitors book an assessment or ask about a workout on WhatsApp.
 
-**Live site:** https://wall966.github.io/Studio-Pulse/ (in Brazilian Portuguese)
+**Live site:** https://studiopulse.app.br/ or https://wall966.github.io/Studio-Pulse/ (in Brazilian Portuguese)
 
 **Location:** [Studio Pulse on Google Maps](https://www.google.com/maps/place/Studio+Pulse/@-21.4269818,-50.0820857,17z/data=!4m2!3m1!1s0x949601003d36031d:0xd8e0f07b3e80afe6)
 
