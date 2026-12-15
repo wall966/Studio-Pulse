@@ -169,6 +169,19 @@ a { color: inherit; }
     background: var(--roxo-escuro);
     mask: url('../img/icone-roxo.png') center / contain no-repeat;
   }
+  /* A foto acompanha a altura da janela, para caber inteira em notebooks */
+  .hero__foto { width: clamp(240px, (100vh - 220px) * .625, 300px); }
+  /* Fotos perto do tamanho original, para não perder nitidez */
+  .sobre .container { grid-template-columns: 380px 1fr; }
+}
+
+/* Monitores grandes: textos e botões crescem junto com a tela; as fotos não */
+@media (min-width: 1440px) {
+  html { font-size: clamp(16px, 1.05vw, 24px); }
+  .container { width: min(76vw, 1840px); }
+  .topo img { width: 11rem; }
+  .hero__foto { justify-self: center; }
+  .sobre .container { justify-content: center; grid-template-columns: 380px auto; gap: 96px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
