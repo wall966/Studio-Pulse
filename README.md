@@ -39,18 +39,6 @@ Landing page for **Studio Pulse**, a personal training studio in Penápolis, Sã
 
 There are no frameworks, dependencies or build step.
 
-## Run locally
-
-```bash
-git clone https://github.com/wall966/Studio-Pulse.git
-cd Studio-Pulse
-npx serve
-```
-
-Then open the address shown in the terminal. `npx` requires [Node.js](https://nodejs.org/); any other static file server also works.
-
-Use a server instead of opening `index.html` directly: browsers can block the SVG icons on `file://` pages.
-
 ## Project structure
 
 ```text
