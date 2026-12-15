@@ -4,6 +4,8 @@ Landing page for **Studio Pulse**, a personal training studio in Penápolis, Sã
 
 **Live site:** https://wall966.github.io/Studio-Pulse/ (in Brazilian Portuguese)
 
+**Location:** [Studio Pulse on Google Maps](https://www.google.com/maps/place/Studio+Pulse/@-21.4269818,-50.0820857,17z/data=!4m2!3m1!1s0x949601003d36031d:0xd8e0f07b3e80afe6)
+
 ![Studio Pulse home page on desktop](screenshots/desktop-home.png)
 
 ## Features
@@ -11,7 +13,7 @@ Landing page for **Studio Pulse**, a personal training studio in Penápolis, Sã
 - **WhatsApp contact with pre-filled messages:** each booking button and workout opens a chat with a message that matches what the visitor tapped.
 - **Responsive layout:** designed for phones first, then adapted to tablets, laptops and large monitors.
 - **Floating call-to-action on mobile:** it hides when the main booking button, the contact section or the footer is on screen.
-- **Studio location:** a header icon and the footer address open the studio's address on Google Maps.
+- **Studio location:** a header icon and the footer address open the studio's page on Google Maps.
 - **Search-friendly:** page metadata, Open Graph tags and structured data (Schema.org `ExerciseGym`).
 - **Accessibility:** semantic HTML, labelled icon links, visible keyboard focus and support for reduced motion.
 - **Content Security Policy:** limits scripts, styles, fonts and images to trusted sources.
