@@ -121,6 +121,7 @@ a { color: inherit; }
 .rede { display: grid; place-items: center; width: 40px; height: 48px; }
 .rede::before { width: 24px; height: 24px; }
 .rede--instagram::before { mask-image: url('../img/instagram.svg'); }
+.rede--local::before { mask-image: url('../img/localizacao.svg'); }
 /* No topo, círculos roxo e amarelo como os destaques do Instagram */
 .topo .redes { gap: 8px; margin: 0; }
 .topo .rede { height: 40px; padding: 0; border-radius: 50%; background: var(--roxo); transition: filter .2s; }
